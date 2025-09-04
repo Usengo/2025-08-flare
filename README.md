@@ -251,3 +251,4 @@ Employees of Flare and employees' family members are ineligible to participate i
 
 Code4rena's rules cannot be overridden by the contents of this README. In case of doubt, please check with C4 staff.
 # 2025-08-flare
+# 2025-08-flare.io
